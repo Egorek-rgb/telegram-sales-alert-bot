@@ -6,6 +6,10 @@
 
 ![Архитектура проекта: генерация CSV, обработка сигналов и графиков, хранение настроек и доставка через Telegram](architecture.svg)
 
+## Скринкаст
+
+[Смотреть озвученный скринкаст (MP4)](screencast.mp4). Сценарий и подсказки для кадров находятся в [SCREENCAST_SCRIPT.md](SCREENCAST_SCRIPT.md).
+
 ## 1. Установить Python
 
 Установите **Python 3.15.3 для Windows 64-bit** с [официальной страницы Python](https://www.python.org/downloads/release/python-3153/). В установщике включите **Add python.exe to PATH**.
